@@ -6,7 +6,7 @@
 
 # Daedalus
 
-### A deep learning library built from first principles in C++17, CUDA, and Python.
+### A deep learning library built in C++17, CUDA, and Python.
 
 </div>
 
