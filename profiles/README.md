@@ -76,13 +76,13 @@ was dominant. The CIFAR profiler reports `data_loading`, `label_conversion`,
 `DAEDALUS_PROFILE_CONV2D=1`, it also prints Conv2D backward time by shape and by
 grad-input, grad-weight, and grad-bias component.
 
-Latest local full MiniVGG command:
+Recorded local full MiniVGG command:
 
 ```powershell
 python .\examples\cifar10_cnn_daedalus.py --model minivgg --epochs 30 --batch-size 128 --device cuda --optimizer adam --lr 0.001 --adam-eps 0.00000001 --weight-decay 0.0005 --augment --lr-schedule step --lr-step-epochs 15,25 --lr-gamma 0.1 --max-train-batches 0 --max-test-batches 0
 ```
 
-The completed run in `examples/results/cifar10_cnn_daedalus.json` reached a
+A completed run in `examples/results/cifar10_cnn_daedalus.json` reached a
 best local test accuracy of 83.84%. Final epoch 30 recorded train loss 0.3863,
 train accuracy 86.48%, test loss 0.4891, test accuracy 83.84%, and 19.7s epoch
 time. Optimized full epochs now run around 19-20s locally after warmup; older

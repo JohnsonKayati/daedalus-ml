@@ -12,10 +12,11 @@
 
 ## About
 
-Daedalus is a systems ML project designed to make the internals of a training
-stack visible and inspectable. The codebase covers tensor storage, autograd,
-kernel dispatch, Python bindings, optimizer behavior, checkpointing, profiling,
-and distributed training primitives.
+Daedalus is a PyTorch-style C++/CUDA deep learning framework I built to
+understand ML systems internals. It is a systems learning project, not a
+production replacement for PyTorch. The codebase covers tensor storage,
+autograd, kernel dispatch, Python bindings, optimizer behavior, checkpointing,
+profiling, and distributed training primitives.
 
 Core areas:
 
@@ -126,6 +127,9 @@ Daedalus includes example workloads for training, profiling, and API coverage:
 
 Benchmark results are tracked separately in [`profiles/RESULTS.md`](profiles/RESULTS.md).
 Profiling workflows and commands are documented in [`profiles/README.md`](profiles/README.md).
+The reported results are narrow, hardware-specific microbenchmarks. PyTorch
+timings are reference measurements from the same benchmark scripts, not a
+general claim that Daedalus outperforms PyTorch overall.
 
 ## Installation
 

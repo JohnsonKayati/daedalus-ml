@@ -16,7 +16,7 @@
 | RTX 4080 BF16 1024x1024 matmul | 1.012 ms custom tiled -> 0.072 ms cuBLAS dispatch | 14.08x faster than Daedalus custom tiled BF16 kernel on this shape |
 | RTX 4080 softmax 2048x4096 | 0.206 ms CUDA | 103.93x vs Daedalus CPU |
 | RTX 4080 cross entropy 2048x4096 | 0.066 ms CUDA | 303.69x vs Daedalus CPU |
-| RTX 4080 AMP MLP | 38.679 ms FP32 -> 4.923 ms AMP | 7.857x faster |
+| RTX 4080 AMP MLP | 38.679 ms FP32 -> 4.923 ms AMP | 7.857x faster than Daedalus FP32 on this synthetic MLP benchmark |
 | MiniVGG CIFAR-10 | 83.84% best test accuracy | 19.5-19.7s epoch time |
 
 ## A100 BF16 Tensor Core Matmul
