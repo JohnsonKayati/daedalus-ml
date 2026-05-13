@@ -8,11 +8,6 @@
 
 ### A deep learning library built from first principles in C++17, CUDA, and Python.
 
-Daedalus is a compact deep learning library with a C++17/CUDA backend and a
-Python API exposed through pybind11. It includes a tensor runtime, dynamic
-autograd, neural-network modules, optimizers, CUDA kernels, mixed precision
-training, checkpointing, and single-node distributed training support.
-
 </div>
 
 ## About
