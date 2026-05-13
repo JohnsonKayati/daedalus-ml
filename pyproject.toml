@@ -1,0 +1,17 @@
+[build-system]
+requires = ["scikit-build-core>=0.9", "pybind11>=3.0"]
+build-backend = "scikit_build_core.build"
+
+[project]
+name = "daedalus"
+version = "0.1.0"
+description = "Daedalus: a minimal PyTorch-style deep learning tensor engine"
+requires-python = ">=3.8"
+
+[tool.scikit-build]
+cmake.build-type = "Release"
+# Python package source lives under python/daedalus/
+wheel.packages = ["python/daedalus"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests/python"]
